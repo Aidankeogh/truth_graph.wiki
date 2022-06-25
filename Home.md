@@ -6,9 +6,9 @@ I think the main issue is that people show me untrue things that I want to see. 
 
 This seems to be a really common problem that is being structurally reinforced by social media. The underlying algorithms recommending which articles should show up on your feed are typically done via collaborative filtering. Collaborative filtering essentially shows you things that similar users have viewed or liked in the past.
 
-If people aren't rigorously fact checking their articles (and lets face it we aren't) this creates something I'm calling the bias cascade. You upvote something because it is something that fits your views, makes your worldview make more sense, and you genuinely expect it be true. It gets shown to another user who probably wants it to be true too. They upvote it. The algorithm shows it to more people. So on and so forth. 
+If people aren't rigorously fact checking their articles (and lets face it we aren't) this creates something I'm calling the bias cascade. You upvote something because it is something that fits into your understanding of the world, and you genuinely expect it be true. It gets shown to another user who probably expects it to be true too. They upvote it. The algorithm shows it to more people. So on and so forth. 
 
-What is being propagated aren't things that are true, but rather things that fit into and reinforce their world view. I think people can see in plain view that this is happening to the other side, but in all likelihood it is probably happening to you too. I know it's happening to me. 
+What is being propagated aren't things that are true, but rather things that fit into and reinforce users world views. I think people can see in plain view that this is happening to the other side, but in all likelihood it is probably happening to you too. I know it's happening to me. 
 
 How can I try to use data science to solve this?
 
