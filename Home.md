@@ -13,9 +13,13 @@ What is being propagated aren't things that are true, but rather things that fit
 How can I try to use data science to solve this?
 
 # The solution:
-Some kind of trust network? I trust certain people on certain topics, they trust their friends, if anyone in that circle says they think a post is BS they can say so and it updates the graph and I find out about it. 
 
-Maybe make it informally bayesian, i.e. I think 50% this is BS. 
+CF -> Shows you things similar users have liked
+BETTER OPTION -> Show you things that have changed similar users' minds. 
+
+How do you get a measure of changing people's minds -- we need some kind of statement of bias beforehand. 
+
+Coming into an article -> get users' a priori estimation of how likely the article thesis is. Then after finishing an article, have users write out whether the article changed their minds at all. 
 
 # The target audience: 
 Rationalists, mostly mid-younger, big into tech, big into AGI. Visits slate star codex and adjacent stuff. I kinda want to help grow out this community too since I think they're great. 
