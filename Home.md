@@ -23,6 +23,7 @@ Coming into an article -> get users' a priori estimation of how likely the artic
 
 Use collaborative filters to get an estimate of people's worldview. Then prioritize articles that were liked despite not fitting into that worldview. 
 
+Treat the error of the collaborative filtering model as articles that changed people's worldviews. Prioritize high error articles, they have something to teach us. 
 
 
 # The target audience: 
