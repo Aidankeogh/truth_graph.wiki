@@ -4,7 +4,7 @@ I can't tell what is true or not on the internet, someone please help.
 
 I think the main issue is that people show me untrue things that I want to see. Fundamentally I am more skeptical of things that don't fit in my world view, but I let things sneak in if they align with my existing biases. 
 
-This isn't just a me problem, this seems to be a really common problem that is being structurally reinforced by social media. The underlying algorithms recommending which articles should show up on your feed are typically done via collaborative filtering. Collaborative filtering essentially shows you things that similar users have viewed or liked in the past. 
+This seems to be a really common problem that is being structurally reinforced by social media. The underlying algorithms recommending which articles should show up on your feed are typically done via collaborative filtering. Collaborative filtering essentially shows you things that similar users have viewed or liked in the past.
 
 If people aren't rigorously fact checking their articles (and lets face it we aren't) this creates something I'm calling the bias cascade. You upvote something because it is something that fits your views, makes your worldview make more sense, and you genuinely expect it be true. It gets shown to another user who probably wants it to be true too. They upvote it. The algorithm shows it to more people. So on and so forth. 
 
