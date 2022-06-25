@@ -14,7 +14,7 @@ How can I try to use data science to solve this?
 
 # The solution:
 
-CF -> Shows you things similar users have liked
+CF -> Shows you things similar users have liked.  
 BETTER OPTION -> Show you things that have changed similar users' minds. 
 
 How do you get a measure of changing people's minds -- we need some kind of statement of bias beforehand. 
