@@ -2,7 +2,7 @@
 
 I can't tell what is true or not on the internet, someone please help. 
 
-I think the main issue is that people show me untrue things that I want to see. Fundamentally I am more skeptical of things that don't fit in my world view, but I let things sneak in if they fit into my existing biases. 
+I think the main issue is that people show me untrue things that I want to see. Fundamentally I am more skeptical of things that don't fit in my world view, but I let things sneak in if they align with my existing biases. 
 
 This isn't just a me problem, this seems to be a really common problem that is being structurally reinforced by social media. The underlying algorithms recommending which articles should show up on your feed are typically done via collaborative filtering. Collaborative filtering essentially shows you things that similar users have viewed or liked in the past. 
 
