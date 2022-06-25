@@ -21,5 +21,9 @@ How do you get a measure of changing people's minds -- we need some kind of stat
 
 Coming into an article -> get users' a priori estimation of how likely the article thesis is. Then after finishing an article, have users write out whether the article changed their minds at all. 
 
+Use collaborative filters to get an estimate of people's worldview. Then prioritize articles that were liked despite not fitting into that worldview. 
+
+
+
 # The target audience: 
 Rationalists, mostly mid-younger, big into tech, big into AGI. Visits slate star codex and adjacent stuff. I kinda want to help grow out this community too since I think they're great. 
