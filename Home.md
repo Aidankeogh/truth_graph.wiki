@@ -10,7 +10,7 @@ If people aren't rigorously fact checking their articles (and lets face it we ar
 
 Even outside of social media, this pattern is often still present, just less explicit. For instance, if a news station chooses which segments they show based on the preferences of their target audience, that optimization process will behave very similarly to collaborative filtering. 
 
-What is being propagated aren't things that are true, but rather things that fit into and reinforce users world views. I think people can see in plain view that this is happening to the other side, but in all likelihood it is probably happening to you too. I know it's happening to me. 
+What is being propagated aren't things that are true, but rather things that fit into and reinforce users world views. I think people can see in plain view that this is happening to the other side, but in all likelihood it is happening to all of us to varying degrees. 
 
 How can I try to use data science to solve this?
 
