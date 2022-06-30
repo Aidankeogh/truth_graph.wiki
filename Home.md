@@ -8,7 +8,7 @@
 * Difficult to do in practice
 * * Only covers provable falsehoods
 * * Requires moderators to be experts on more subjects than is reasonable
-* * Doesn't handle situation where moderators have false beliefs
+* * Causes problems if moderators hold false beliefs
 * * By the time an article is removed, the damage is usually already done
 * Unpopular
 * * False positives are inevitable, feels like censorship
