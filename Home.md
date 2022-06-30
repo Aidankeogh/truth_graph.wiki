@@ -1,7 +1,8 @@
 # Misinformation
 * Massive problem
-* Some from foreign attacks
-* Causes political instability, 
+* Drives polarization, and political instability
+* Creates an attack vector for foreign adversaries
+* Causes rifts between families and friends
 
 # Common solution: Moderation
 * Difficult to do in practice
