@@ -20,7 +20,6 @@
 * Users all agree with one another
 * Limited diversity in perspective
 * Disagreement is downvoted/removed
-* * Fact checking isn't incentivized
 * Moderators often support the echo chamber
 
 ## Relation to misinformation
