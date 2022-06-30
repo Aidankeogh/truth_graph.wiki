@@ -1,4 +1,42 @@
-# The problem:
+# Misinformation
+* Massive problem
+* Some from foreign attacks
+* Causes political instability, 
+
+# Common solution: Moderation
+* Difficult to do in practice
+* * Only covers provable falsehoods
+* * Requires moderators to be experts on more subjects than is reasonable
+* * Doesn't handle situation where moderators have false beliefs
+* * By the time an article is removed, the damage is usually already done
+* Unpopular
+* * False positives are inevitable, feels like censorship
+* * Raises questions about the extent to which mods are shaping discussion
+* * Streisand effect, attention going to the fact something was removed can end up promoting the article
+
+# Better solution: Break up echo chambers
+## What is an echo chamber?
+* Users all agree with one another
+* Limited diversity in perspective
+* Disagreement is downvoted/removed
+* * Fact checking isn't incentivized
+* Moderators often support the echo chamber
+
+## Relation to misinformation
+* Content is promoted if it supports the group's common views, even if the content is inaccurate
+* Fact checking is discouraged if it disagrees with the group's main narrative
+* Even accurate info can lead to a huge sampling bias, with users thinking rare events are very common
+* If users take what they see as true, this creates a feedback loop where people become more likely to believe more absurd falsehoods
+
+## What is driving echo-chamberization?
+* Echo chambers are a natural result of tailoring media to appeal to a specific target audience
+* For advertising based models, which is most media, this creates as strong economic incentive
+* On social media, collaborative filtering algorithms heavily play into the problem. 
+* * CF: Show users things that similar users have liked in the past
+
+## Creating a model of an echo chamber
+
+# Original, personal problem statement. 
 
 I can't tell what is true or not on the internet, someone please help. 
 
@@ -14,7 +52,7 @@ What is being propagated aren't things that are true, but rather things that fit
 
 How can I try to use data science to solve this?
 
-# The solution:
+# Alternative to collaborative filtering:
 
 CF -> Shows you things similar users have liked.  
 BETTER OPTION -> Show you things that have changed similar users' minds. 
