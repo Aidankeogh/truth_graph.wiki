@@ -1,5 +1,5 @@
 # Misinformation
-* Massive problem
+* Maybe the biggest problem of our day
 * Drives polarization, and political instability
 * Creates an attack vector for foreign adversaries
 * Causes rifts between families and friends
