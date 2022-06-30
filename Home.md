@@ -27,7 +27,7 @@
 * Fact checking is discouraged if it disagrees with the group's main narrative
 * Even accurate info can lead to a huge sampling bias, with users thinking rare events are very common
 * If users take what they see as true, this creates a feedback loop where people become more likely to believe more absurd falsehoods
-* Generally speaking, people tend to be more skeptical of things that don't fit their worldview.
+* Generally speaking, people tend to be less skeptical of things that fit their world view. 
 
 ## What is driving echo-chamberization?
 * Echo chambers are a natural result of tailoring media to appeal to a specific target audience
