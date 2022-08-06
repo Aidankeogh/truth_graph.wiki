@@ -1,3 +1,9 @@
+# RL conception of misinformation
+
+In RL an agent has a *model* of their world, that they use to determine which *actions* are beneficial to them.
+
+Misinformation is an attempt to alter the agent's model such that the agent chooses actions that benefit the misleader instead. 
+
 # Misinformation
 * Maybe the biggest problem of our day
 * Drives polarization, and political instability
