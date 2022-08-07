@@ -5,6 +5,7 @@ My original motivation for writing this came from a project I'm working on, I'm 
 Agents have a model of their world that they use to determine which actions will maximize their rewards. `
 
 Misinformation campaigns are attempts to modify an agent's model of the world such that it is both
+
 A) Less accurate  
 B) Leads them to choose actions that benefit the misinformer  
 
