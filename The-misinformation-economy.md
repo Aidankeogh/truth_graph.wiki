@@ -2,10 +2,10 @@ Political misinformation has become a pretty serious topic of late, I'm sure mos
 
 My original motivation for writing this came from a project I'm working on, I'm trying to model the spread of misinformation between reinforcement learning agents inside of toy simulations. You could kinda think about this like creating AIs to play games sorta like mafia, secret hitler, or among us. Games where players need to share information but can't trust each other. One of the first things I needed to do was create a good definition of misinformation in this context, here's what I landed on:
 
-Agents have a model of their world that they use to determine which actions will maximize their rewards. `
+People have a model of their world that they use to determine which actions will be beneficial.
 
-Misinformation campaigns are attempts to modify an agent's model of the world such that it is both
-
+Misinformation campaigns are attempts to modify a person's model of the world such that it is  
 A) Less accurate  
+and  
 B) Leads them to choose actions that benefit the misinformer  
 
